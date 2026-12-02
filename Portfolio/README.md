@@ -39,12 +39,13 @@ Cada projeto fica em uma subpasta de [`projetos/`](projetos/), com um `README.md
 - **Resultado**: prints, link publicado e ganhos obtidos
 
 ```
-Portfolio/
-├── README.md
-└── projetos/
-    └── nome-do-projeto/
-        ├── README.md
-        └── imagens/
+Arventhis/
+└── Portfolio/
+    ├── README.md
+    └── projetos/
+        └── nome-do-projeto/
+            ├── README.md
+            └── imagens/
 ```
 
 ---
