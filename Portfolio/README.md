@@ -1,8 +1,8 @@
 # Portfólio Arventhis
 
-Ajudo empresas, empreendedores e profissionais a fortalecer sua presença digital com sites modernos, funcionais e responsivos.
+A Arventhis ajuda empresas, empreendedores e profissionais a fortalecer sua presença digital com sites modernos, funcionais e responsivos.
 
-Meu trabalho une tecnologia, experiência do usuário e visão estratégica para transformar necessidades de negócio em soluções digitais eficientes.
+O trabalho une tecnologia, experiência do usuário e visão estratégica para transformar necessidades de negócio em soluções digitais eficientes.
 
 ---
 
@@ -16,14 +16,14 @@ Meu trabalho une tecnologia, experiência do usuário e visão estratégica para
 - **Performance, SEO técnico** e experiência do usuário
 - **Integrações** com formulários, WhatsApp, APIs e ferramentas externas
 
-## Como trabalho
+## Como trabalhamos
 
 1. **Entendimento**: cada projeto começa pela necessidade do cliente.
-2. **Planejamento**: estruturo a solução e defino os requisitos.
-3. **Desenvolvimento**: conduzo a construção com atenção à qualidade, à funcionalidade e à experiência de navegação.
+2. **Planejamento**: a solução é estruturada e os requisitos são definidos.
+3. **Desenvolvimento**: a construção é conduzida com atenção à qualidade, à funcionalidade e à experiência de navegação.
 4. **Entrega**: o resultado é uma solução alinhada aos objetivos do negócio, com organização, comunicação transparente e atenção aos detalhes.
 
-Atendo projetos pontuais e também parcerias de desenvolvimento de longo prazo.
+A Arventhis atende projetos pontuais e também parcerias de desenvolvimento de longo prazo.
 
 ---
 
