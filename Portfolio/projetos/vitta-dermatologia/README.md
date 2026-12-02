@@ -4,6 +4,8 @@ Landing page premium para uma clínica de dermatologia clínica e estética.
 
 > **Projeto conceitual.** A Vitta Dermatologia é uma clínica fictícia criada como case de portfólio da Arventhis. Profissionais, contatos, endereço e tratamentos são demonstrativos.
 
+![Página inicial da Vitta Dermatologia no computador](imagens/desktop.png)
+
 ## Contexto
 
 Clínicas de dermatologia disputam a atenção de pacientes que comparam várias opções antes de agendar. Muitas usam sites montados a partir de templates genéricos, que não transmitem confiança nem deixam claro como marcar uma consulta.
@@ -56,11 +58,17 @@ A página tem estas seções:
 
 ## Resultado
 
+<p align="center">
+  <img src="imagens/mobile.png" alt="Versão para celular da Vitta Dermatologia" width="300">
+</p>
+
 - **Responsividade:** página testada em 1440, 1280, 768, 390 e 320 px, sem rolagem horizontal.
 - **Testes manuais:** formulário (validação, máscara, caminho com e sem integração), accordion, galeria, menu mobile e política de privacidade, sem erros no console.
 - **Build de produção:** cerca de 90 KB de JavaScript (gzip).
 
 ### Estrutura
+
+A pasta [`demo/`](demo/) traz a versão compilada, com as fotos locais, pronta para abrir em qualquer servidor estático. A pasta [`imagens/`](imagens/) guarda os prints deste README.
 
 ```
 src/
