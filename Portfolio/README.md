@@ -32,7 +32,7 @@ A Arventhis atende projetos pontuais e também parcerias de desenvolvimento de l
 | Projeto | Descrição | Tecnologias | Link |
 |---------|-----------|-------------|------|
 | Site Arventhis | Site institucional da empresa, com apresentação da metodologia, planos e canais de contato | HTML, CSS, JavaScript | [arventhis.com.br](https://arventhis.com.br/) |
-| Vitta Dermatologia | Landing page conceitual de uma clínica de dermatologia clínica e estética, com formulário de agendamento validado | React, Vite, Tailwind CSS | [Código e detalhes](projetos/vitta-dermatologia/) |
+| Vitta Dermatologia | Landing page conceitual de uma clínica de dermatologia clínica e estética, com formulário de agendamento validado | React, Vite, Tailwind CSS | [Ver online](https://vitta-dermatologia-indol.vercel.app) · [Código](projetos/vitta-dermatologia/) |
 
 Cada projeto fica em uma subpasta de [`projetos/`](projetos/), com um `README.md` que descreve:
 

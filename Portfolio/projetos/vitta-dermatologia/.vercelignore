@@ -1,0 +1,11 @@
+# Não enviar ao Vercel: dependências e build locais, prints e variáveis de ambiente
+node_modules
+dist
+prints-workana
+.env
+.env.*
+!.env.example
+
+# Só existem no repositório do portfólio: versão compilada e prints
+demo
+imagens
