@@ -1,27 +1,29 @@
 # Portfólio Arventhis
 
-> **Tecnologia que transforma negócios.**
-> Consultoria estratégica em tecnologia: diagnóstico real, solução sob medida e parceria contínua.
+Ajudo empresas, empreendedores e profissionais a fortalecer sua presença digital com sites modernos, funcionais e responsivos.
 
-Este repositório reúne os projetos desenvolvidos pela **[Arventhis](https://arventhis.com.br/)**, de sites institucionais a automações e agentes de inteligência artificial. Cada projeto mostra o problema do cliente, a solução proposta e as tecnologias utilizadas.
+Meu trabalho une tecnologia, experiência do usuário e visão estratégica para transformar necessidades de negócio em soluções digitais eficientes.
 
 ---
 
-## O que a Arventhis entrega
+## Principais serviços
 
-| Solução | O que inclui |
-|---------|--------------|
-| **Presença digital** | Sites profissionais e responsivos, com estrutura focada em conversão, integração com WhatsApp e redes sociais e SEO aplicado |
-| **Automação e IA** | Agentes de IA integrados ao site, automação de atendimento e qualificação inteligente de leads |
-| **Ecossistema operacional** | Múltiplos agentes de IA, automação de processos internos e dashboards estratégicos |
-| **Dados e sistemas** | Modelagem e consultas em banco de dados (SQL), integrações e manutenção de sistemas |
+- **Sites institucionais e corporativos**
+- **Landing pages** focadas em conversão e geração de leads
+- **Lojas virtuais (e-commerce)**: desenvolvimento e estruturação
+- **Redesign** e modernização de sites existentes
+- **Interfaces responsivas** para computadores, tablets e smartphones
+- **Performance, SEO técnico** e experiência do usuário
+- **Integrações** com formulários, WhatsApp, APIs e ferramentas externas
 
-## Como trabalhamos
+## Como trabalho
 
-1. **Diagnóstico**: entender o negócio, os usuários e as lacunas tecnológicas antes de qualquer proposta.
-2. **Alinhamento**: escopo, prazos e expectativas definidos com transparência.
-3. **Desenvolvimento**: ciclos curtos, com demonstrações regulares do andamento.
-4. **Entrega e parceria**: homologação, entrega e acompanhamento depois do projeto pronto.
+1. **Entendimento**: cada projeto começa pela necessidade do cliente.
+2. **Planejamento**: estruturo a solução e defino os requisitos.
+3. **Desenvolvimento**: conduzo a construção com atenção à qualidade, à funcionalidade e à experiência de navegação.
+4. **Entrega**: o resultado é uma solução alinhada aos objetivos do negócio, com organização, comunicação transparente e atenção aos detalhes.
+
+Atendo projetos pontuais e também parcerias de desenvolvimento de longo prazo.
 
 ---
 
@@ -33,20 +35,10 @@ Este repositório reúne os projetos desenvolvidos pela **[Arventhis](https://ar
 
 Cada projeto fica em uma subpasta de [`projetos/`](projetos/), com um `README.md` que descreve:
 
-- **Contexto**: quem é o cliente (ou o cenário) e qual era o problema
+- **Contexto**: quem é o cliente (ou o cenário) e qual era a necessidade
 - **Solução**: o que foi construído e por quê
 - **Tecnologias**: linguagens, ferramentas e serviços utilizados
 - **Resultado**: prints, link publicado e ganhos obtidos
-
-```
-Arventhis/
-└── Portfolio/
-    ├── README.md
-    └── projetos/
-        └── nome-do-projeto/
-            ├── README.md
-            └── imagens/
-```
 
 ---
 
@@ -56,4 +48,4 @@ Arventhis/
 - E-mail: contato@arventhis.com.br
 - Rio de Janeiro, Brasil
 
-Quer um projeto parecido? Entre em contato para agendar um diagnóstico sem compromisso.
+**Vamos transformar sua ideia em uma solução digital!**

@@ -1,9 +1,8 @@
 # Arventhis
 
-> **Tecnologia que transforma negócios.**
-> Diagnóstico real. Solução sob medida. Parceria para sempre.
+Ajudo empresas, empreendedores e profissionais a fortalecer sua presença digital com sites modernos, funcionais e responsivos, unindo tecnologia, experiência do usuário e visão estratégica.
 
-A **[Arventhis](https://arventhis.com.br/)** é uma consultoria estratégica em tecnologia. Ela desenvolve sites profissionais, automação de atendimento, agentes de inteligência artificial e dashboards, e todo projeto começa por um diagnóstico do negócio.
+**Serviços:** sites institucionais · landing pages · e-commerce · redesign · interfaces responsivas · SEO técnico e performance · integrações com WhatsApp, formulários e APIs
 
 ## Conteúdo
 
@@ -16,3 +15,5 @@ A **[Arventhis](https://arventhis.com.br/)** é uma consultoria estratégica em 
 - Site: [arventhis.com.br](https://arventhis.com.br/)
 - E-mail: contato@arventhis.com.br
 - Rio de Janeiro, Brasil
+
+**Vamos transformar sua ideia em uma solução digital!**
